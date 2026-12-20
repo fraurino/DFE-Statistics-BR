@@ -1,1 +1,1 @@
-{"status": "failure", "consulta": "2026-12-19T17:14:08.698042+00:00", "inicio": "2026-12-19T17:11:52.989717+00:00", "proxima_consulta": "2026-12-20T12:17:00+00:00", "duracao_segundos": 135.71, "ultima_consulta_sucesso": "2026-12-08T02:10:28.382346+00:00"}
+{"status": "success", "consulta": "2026-12-20T17:23:28.339325+00:00", "inicio": "2026-12-20T17:23:27.022080+00:00", "proxima_consulta": "2026-12-31T12:17:00+00:00", "duracao_segundos": 1.32, "ultima_consulta_sucesso": "2026-12-20T17:23:28.339325+00:00"}
