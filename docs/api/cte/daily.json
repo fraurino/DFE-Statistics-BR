@@ -16,5 +16,11 @@
     "variacao": null,
     "dias_observados": 0,
     "parcial": true
+  },
+  {
+    "periodo": "2026-12-31",
+    "variacao": null,
+    "dias_observados": 0,
+    "parcial": true
   }
 ]
